@@ -1,0 +1,39 @@
+.carousel-item .ph img {
+  width: 100%;
+}
+.carousel-item .ph {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: auto;
+  transform: translatey(50%);
+}
+
+.capture h3 {
+  position: relative;
+}
+
+.carousel-inner h3::after {
+  content: "";
+  width: 80px;
+  height: 3px;
+  position: absolute;
+  top: 105%;
+  left: 50%;
+  background-color: aqua;
+  transform: translatex(-50%);
+}
+
+.carousel .carousel-indicators [data-bs-target] {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  text-indent: unset;
+}
+
+.carousel .carousel-indicators [data-bs-target] img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
